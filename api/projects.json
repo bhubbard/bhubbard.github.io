@@ -639,7 +639,7 @@
       "transformer"
     ],
     "is_archived": false,
-    "pushed_at": "2026-12-01T08:58:47Z"
+    "pushed_at": "2026-12-01T18:30:09Z"
   },
   {
     "name": "vhud-rs",
@@ -1339,7 +1339,7 @@
       "web-performance"
     ],
     "is_archived": false,
-    "pushed_at": "2026-12-01T09:00:05Z"
+    "pushed_at": "2026-12-01T09:00:25Z"
   },
   {
     "name": "box3d-rs",
@@ -3640,6 +3640,35 @@
     "topics": [],
     "is_archived": false,
     "pushed_at": "2026-11-25T06:08:02Z"
+  },
+  {
+    "name": "humancut",
+    "description": "Remove AI writing tells and visual artifact slop from prose, social posts, and HTML pages.",
+    "language": "Rust",
+    "category": "cli",
+    "categories": [
+      "cli",
+      "rust"
+    ],
+    "stars": 0,
+    "has_pages": false,
+    "page_url": null,
+    "has_benchmarks": false,
+    "benchmark_url": null,
+    "github_url": "https://github.com/bhubbard/humancut",
+    "target_url": "https://github.com/bhubbard/humancut",
+    "topics": [
+      "agent-skills",
+      "ai-slop",
+      "claude-code",
+      "cli",
+      "cursor",
+      "humanizer",
+      "rust",
+      "writing"
+    ],
+    "is_archived": false,
+    "pushed_at": "2026-12-01T18:07:41Z"
   },
   {
     "name": "kisekifs",
