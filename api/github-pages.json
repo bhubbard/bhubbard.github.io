@@ -111,6 +111,34 @@
     "pushed_at": "2026-11-01T21:45:02Z"
   },
   {
+    "name": "apfel-rs",
+    "description": "High-performance Rust fork of apfel: Apple Intelligence on-device FoundationModels from the CLI and OpenAI-compatible server.",
+    "language": "Rust",
+    "category": "cli",
+    "categories": [
+      "cli",
+      "rust"
+    ],
+    "stars": 2,
+    "has_pages": true,
+    "page_url": "https://code.brandonhubbard.com/apfel-rs/",
+    "has_benchmarks": true,
+    "benchmark_url": "https://github.com/bhubbard/apfel-rs/blob/main/BENCHMARKS.md",
+    "github_url": "https://github.com/bhubbard/apfel-rs",
+    "target_url": "https://code.brandonhubbard.com/apfel-rs/",
+    "topics": [
+      "apple-intelligence",
+      "cli",
+      "foundation-models",
+      "local-ai",
+      "on-device-ai",
+      "openai-compatible",
+      "rust"
+    ],
+    "is_archived": false,
+    "pushed_at": "2026-12-03T00:38:35Z"
+  },
+  {
     "name": "blender-rs",
     "description": "Memory-safe, high-performance pure Rust port of Blender 3D creation suite \u2014 mesh modeling, scene graph, and rendering pipeline.",
     "language": "Rust",
@@ -281,34 +309,6 @@
     ],
     "is_archived": false,
     "pushed_at": "2026-11-01T21:43:58Z"
-  },
-  {
-    "name": "apfel-rs",
-    "description": "High-performance Rust fork of apfel: Apple Intelligence on-device FoundationModels from the CLI and OpenAI-compatible server.",
-    "language": "Rust",
-    "category": "cli",
-    "categories": [
-      "cli",
-      "rust"
-    ],
-    "stars": 1,
-    "has_pages": true,
-    "page_url": "https://code.brandonhubbard.com/apfel-rs/",
-    "has_benchmarks": true,
-    "benchmark_url": "https://github.com/bhubbard/apfel-rs/blob/main/BENCHMARKS.md",
-    "github_url": "https://github.com/bhubbard/apfel-rs",
-    "target_url": "https://code.brandonhubbard.com/apfel-rs/",
-    "topics": [
-      "apple-intelligence",
-      "cli",
-      "foundation-models",
-      "local-ai",
-      "on-device-ai",
-      "openai-compatible",
-      "rust"
-    ],
-    "is_archived": false,
-    "pushed_at": "2026-12-03T00:38:35Z"
   },
   {
     "name": "auto-editor-rs",
@@ -589,7 +589,7 @@
       "prompt-engineering"
     ],
     "is_archived": false,
-    "pushed_at": "2026-11-14T20:01:01Z"
+    "pushed_at": "2026-12-07T06:47:54Z"
   },
   {
     "name": "talks",
@@ -1339,7 +1339,7 @@
       "web-performance"
     ],
     "is_archived": false,
-    "pushed_at": "2026-12-05T14:46:42Z"
+    "pushed_at": "2026-12-06T14:45:29Z"
   },
   {
     "name": "box3d-rs",
