@@ -317,8 +317,34 @@
   customElements.define('hubbardlabs-chrome', HubbardLabsChrome);
   customElements.define('hubbardlabs-footer', HubbardLabsFooter);
 
+  const stripLegacyChrome = () => {
+    const legacySelectors = [
+      'header.site-header',
+      '#topHeader',
+      '.mobile-nav',
+      '#mobileNav',
+      '.subnav-bar',
+      '.subnav',
+    ];
+    for (const sel of legacySelectors) {
+      document.querySelectorAll(sel).forEach((el) => el.remove());
+    }
+
+    // Remove any other header/nav/footer that is purely legacy brandonhubbard.com / code portal chrome
+    document.querySelectorAll('body > header, body > nav, footer').forEach((el) => {
+      if (el.closest('hubbardlabs-chrome, hubbardlabs-footer')) return;
+      const html = el.innerHTML || '';
+      const isLegacy =
+        /bh-square-logo|brandonhubbard\.com|BRANDON HUBBARD|CODE PORTAL|CODE\.BRANDONHUBBARD\.COM|HUBBARDLABS\.COM<\/a>\s*<\/span>|Engineering Portal/i.test(
+          html,
+        );
+      if (isLegacy) el.remove();
+    });
+  };
+
   const mount = () => {
     if (!document.body) return;
+    stripLegacyChrome();
     if (!document.querySelector('hubbardlabs-chrome')) {
       document.body.prepend(document.createElement('hubbardlabs-chrome'));
     }
