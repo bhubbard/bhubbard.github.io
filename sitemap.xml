@@ -2,811 +2,811 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Root Flagship Engineering Portal -->
   <url>
-    <loc>https://code.brandonhubbard.com/</loc>
+    <loc>https://docs.hubbardlabs.com/</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/apfel-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/apfel-rs/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/bullet3-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/bullet3-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/nanoswarm-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/nanoswarm-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/timesfm-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/timesfm-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/uxsim-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/uxsim-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/zev-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/zev-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/flareguard/</loc>
+    <loc>https://docs.hubbardlabs.com/flareguard/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/flarelint/</loc>
+    <loc>https://docs.hubbardlabs.com/flarelint/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/flareops/</loc>
+    <loc>https://docs.hubbardlabs.com/flareops/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/flareperf/</loc>
+    <loc>https://docs.hubbardlabs.com/flareperf/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-client-directive-ai/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-client-directive-ai/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-compress-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-compress-rs/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-audit-nano/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-audit-nano/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-broken-anchor-healer/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-broken-anchor-healer/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-content-linter/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-content-linter/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-copy-optimizer/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-copy-optimizer/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-i18n-coverage/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-i18n-coverage/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-island-hydration-advisor/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-island-hydration-advisor/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-mock-generator/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-mock-generator/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-dev-schema-scaffolder/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-dev-schema-scaffolder/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-og-smart-crop/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-og-smart-crop/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-prefetch-ai-brief/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-prefetch-ai-brief/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-rehype-nano-code/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-rehype-nano-code/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/astro-schema-ld-verifier/</loc>
+    <loc>https://docs.hubbardlabs.com/astro-schema-ld-verifier/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/active-ragdoll-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/active-ragdoll-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/aesir-utils-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/aesir-utils-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/agentarena-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/agentarena-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/alt-text-ai/</loc>
+    <loc>https://docs.hubbardlabs.com/alt-text-ai/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/animated-gradient-cover-block/</loc>
+    <loc>https://docs.hubbardlabs.com/animated-gradient-cover-block/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/antispambot-cf-worker/</loc>
+    <loc>https://docs.hubbardlabs.com/antispambot-cf-worker/</loc>
     <lastmod>2022-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/auge-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/auge-rs/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/auto-editor-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/auto-editor-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/blender-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/blender-rs/</loc>
     <lastmod>2026-11-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/box3d-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/box3d-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/clearwater-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/clearwater-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/clippy-cf-reporter/</loc>
+    <loc>https://docs.hubbardlabs.com/clippy-cf-reporter/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/comfyui-ltxvideo-mlx-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/comfyui-ltxvideo-mlx-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/decision-index/</loc>
+    <loc>https://docs.hubbardlabs.com/decision-index/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/defy-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/defy-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/desktop-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/desktop-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/detour-crowd-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/detour-crowd-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/dialogger-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/dialogger-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/ffmpeg-skill-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/ffmpeg-skill-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/fonoster/</loc>
+    <loc>https://docs.hubbardlabs.com/fonoster/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/freevideo-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/freevideo-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/gambetta-netcode-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/gambetta-netcode-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/gcf-pubsub-webhook/</loc>
+    <loc>https://docs.hubbardlabs.com/gcf-pubsub-webhook/</loc>
     <lastmod>2020-02-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/generate-glb-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/generate-glb-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/handbrake-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/handbrake-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/homebrew-tap/</loc>
+    <loc>https://docs.hubbardlabs.com/homebrew-tap/</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/hunyuan3d-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/hunyuan3d-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/hyperframes/</loc>
+    <loc>https://docs.hubbardlabs.com/hyperframes/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/hypit-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/hypit-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/image-altext/</loc>
+    <loc>https://docs.hubbardlabs.com/image-altext/</loc>
     <lastmod>2024-04-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/juicefs-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/juicefs-rs/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/kadraj/</loc>
+    <loc>https://docs.hubbardlabs.com/kadraj/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/kubeezcut-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/kubeezcut-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/kumo-drift-checks/</loc>
+    <loc>https://docs.hubbardlabs.com/kumo-drift-checks/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/latentsync-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/latentsync-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/littlebit-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/littlebit-rs/</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/locals/</loc>
+    <loc>https://docs.hubbardlabs.com/locals/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/longcat-video-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/longcat-video-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/lossless-cut-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/lossless-cut-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/lux-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/lux-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/lyra-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/lyra-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mflux-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mflux-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/minimal-hud-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/minimal-hud-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/minimind/</loc>
+    <loc>https://docs.hubbardlabs.com/minimind/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mlt-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mlt-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mlx-audio-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mlx-audio-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mlx-embeddings-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mlx-embeddings-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mlx-gen-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mlx-gen-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/mlx-video-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/mlx-video-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/musetalk-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/musetalk-rs/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/neteq-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/neteq-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/olive-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/olive-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/open-generative-ai-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/open-generative-ai-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/open-higgsfield-ai-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/open-higgsfield-ai-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/opendental/</loc>
+    <loc>https://docs.hubbardlabs.com/opendental/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/openmontage-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/openmontage-rs/</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/openrw-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/openrw-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/opensource-clipping-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/opensource-clipping-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/paperclip-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/paperclip-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/partikel/</loc>
+    <loc>https://docs.hubbardlabs.com/partikel/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/plane-cf/</loc>
+    <loc>https://docs.hubbardlabs.com/plane-cf/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/plugin-updater-cf-worker/</loc>
+    <loc>https://docs.hubbardlabs.com/plugin-updater-cf-worker/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/poormans-camera-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/poormans-camera-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/post-navigation-block/</loc>
+    <loc>https://docs.hubbardlabs.com/post-navigation-block/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/pressable-cli/</loc>
+    <loc>https://docs.hubbardlabs.com/pressable-cli/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/radial-menu-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/radial-menu-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/rea-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/rea-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/rest-api-examples/</loc>
+    <loc>https://docs.hubbardlabs.com/rest-api-examples/</loc>
     <lastmod>2024-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sadtalker-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/sadtalker-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sdf-math-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/sdf-math-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/searchphone/</loc>
+    <loc>https://docs.hubbardlabs.com/searchphone/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/send-to-pubsub/</loc>
+    <loc>https://docs.hubbardlabs.com/send-to-pubsub/</loc>
     <lastmod>2022-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sensitive-image-block/</loc>
+    <loc>https://docs.hubbardlabs.com/sensitive-image-block/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/serpbear/</loc>
+    <loc>https://docs.hubbardlabs.com/serpbear/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sfxr-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/sfxr-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/simplecar2-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/simplecar2-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sitemap-scan/</loc>
+    <loc>https://docs.hubbardlabs.com/sitemap-scan/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/skills/</loc>
+    <loc>https://docs.hubbardlabs.com/skills/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/sumo-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/sumo-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/tactical-ai-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/tactical-ai-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/tlab-vehicle-physics-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/tlab-vehicle-physics-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/toontalker-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/toontalker-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/translate-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/translate-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/tufazip-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/tufazip-rs/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/unlighthouse-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/unlighthouse-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/upscayl-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/upscayl-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/vhud-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/vhud-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/video-retalking-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/video-retalking-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/vite-plus-commitlint/</loc>
+    <loc>https://docs.hubbardlabs.com/vite-plus-commitlint/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/vite-plus-kumo-ui/</loc>
+    <loc>https://docs.hubbardlabs.com/vite-plus-kumo-ui/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/vite-plus-wrangler/</loc>
+    <loc>https://docs.hubbardlabs.com/vite-plus-wrangler/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/voicestudio-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/voicestudio-rs/</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/void-model-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/void-model-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/watertight-meshes-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/watertight-meshes-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wav2lip-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/wav2lip-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/woo-order-to-google-storage/</loc>
+    <loc>https://docs.hubbardlabs.com/woo-order-to-google-storage/</loc>
     <lastmod>2022-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-blockmarkup-mcp/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-blockmarkup-mcp/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-cleanup-scripts/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-cleanup-scripts/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-clio-api/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-clio-api/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-cloudflare-d1/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-cloudflare-d1/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-cloudflare-kv/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-cloudflare-kv/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-gemini-cleaner/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-gemini-cleaner/</loc>
     <lastmod>2025-06-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-givebutter-api/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-givebutter-api/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-lawmatics-api/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-lawmatics-api/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-plugin-uninstalls/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-plugin-uninstalls/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-pressable-api/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-pressable-api/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-spinupwp-api/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-spinupwp-api/</loc>
     <lastmod>2025-06-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/wp-theme-check-cli/</loc>
+    <loc>https://docs.hubbardlabs.com/wp-theme-check-cli/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/yoast-seo-audit/</loc>
+    <loc>https://docs.hubbardlabs.com/yoast-seo-audit/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://code.brandonhubbard.com/yt-dlp-rs/</loc>
+    <loc>https://docs.hubbardlabs.com/yt-dlp-rs/</loc>
     <lastmod>2026-11-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
